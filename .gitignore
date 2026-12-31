@@ -1,0 +1,60 @@
+# Xcode
+#
+# User-specific Xcode data (never share these)
+xcuserdata/
+*.xcuserdatar
+*.xcuserstate
+*.xcplaygroundtimeline
+
+# Build artifacts
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.hmap
+*.xcres
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode user/personal settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.moved-aside
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Swift Package Manager
+.build/
+Package.pins
+Package.resolved
+
+# CocoaPods (not used here, but safe to ignore)
+Pods/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# App signing / sensitive
+*.mobileprovision
+*.p12
+*.keystore
+signing/
+*.cer
+
+# Note: we deliberately DO NOT ignore Momentum.xcodeproj — the project file
+# is committed so the repo opens and builds directly. It can always be
+# regenerated from project.yml with `xcodegen generate`.
