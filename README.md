@@ -2,6 +2,10 @@
 
 A clean, minimal habit tracker for iOS, built with **SwiftUI**. Track the routines you want to keep, build streaks, and watch your consistency grow.
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="Momentum habit list showing three habits with streaks and weekly progress" width="320">
+</p>
+
 ## Features
 
 - **Habit list** with per-habit weekly progress and live streak counters
